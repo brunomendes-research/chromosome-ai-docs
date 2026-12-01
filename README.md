@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="ChromosomeAI — artificial intelligence for computational cytogenetics; conceptual illustration" width="100%">
+</p>
+
 <h1 align="center">ChromosomeAI</h1>
 <p align="center"><strong>Artificial Intelligence for Computational Cytogenetics</strong></p>
 <p align="center">Computer Vision · Chromosome Segmentation · Deep Learning</p>
